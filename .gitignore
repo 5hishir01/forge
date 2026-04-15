@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+venv/
+.venv/
+*.pt
+*.safetensors
+*.bin
+
+# Models (too large for git)
+/models/
+*.ckpt
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Output files
+/outputs/
+*.png
+*.jpg
+*.mp4
+demo/outputs/
+
+# OS
+.DS_Store
+Thumbs.db
